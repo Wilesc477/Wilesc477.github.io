@@ -13,7 +13,7 @@ body {
 }
 
 header {
-    background-color: #4F46E5;
+    background-color: #4472C4;
     color: #FAFAFA;
     padding: 20px;
     text-align: center;
@@ -41,7 +41,7 @@ h3 {
 }
 
 button {
-    background-color: #4F46E5;
+    background-color: #4472C4;
     color: #FAFAFA;
     font-size: 16px;
     padding: 12px 28px;
@@ -50,7 +50,7 @@ button {
 }
 
 button:hover {
-    background-color: #6366F1;
+    background-color: #2F5597;
 }
 
 .content {
@@ -58,13 +58,13 @@ button:hover {
     display: none;
     overflow: hidden;
     color: #FAFAFA;
-    background-color: #6366F1;
+    background-color: #4472C4;
 }
 
 .sideNav ul {
-    list-style-type:none;
+    list-style-type: none;
     line-height: 200%;
-    padding-left:0;
+    padding-left: 0;
 }
 
 .sideNav ul li a {
@@ -75,13 +75,13 @@ button:hover {
 }
 
 .sideNav ul li a:hover {
-    background-color: #6366F1;
+    background-color: #2F5597;
 }
 
 img.right {
-    float:right;
-    max-width:100%;
-    height:auto;
+    float: right;
+    max-width: 100%;
+    height: auto;
 }
 
 .sideNav {
@@ -91,14 +91,14 @@ img.right {
     z-index: 1;
     top: 0;
     left: 0;
-    background-color: #4F46E5;
+    background-color: #4472C4;
     overflow-x: hidden;
     padding-top: 20px;
     border-right: 4px solid #222831;
 }
 
 section {
-    line-height:1.6;
+    line-height: 1.6;
     margin-left: 160px;
     border: 1px solid #E5E7EB;
     border-radius: 8px;
@@ -109,14 +109,14 @@ section {
 
 .subHead {
     text-align: left;
-    font-weight:bold;
+    font-weight: bold;
     font-size: 1.17em;
 }
 
 footer {
     text-align: center;
     padding: 20px;
-    background-color: #4F46E5;
+    background-color: #4472C4;
     color: #FAFAFA;
     bottom: 0;
     width: 100%;
