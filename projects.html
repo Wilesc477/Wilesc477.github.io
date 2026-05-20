@@ -1,54 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <link rel="stylesheet" href="default.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-        <script src="script.js"></script>
-        <title>Projects</title>
-    </head>
-    <body>
-        <header>
-            <h1>Projects</h1>
-        </header>
-        <section>
-            <h2>SmallTalks</h2>
-            <div class="subHead">Probability & Tarot Readings</div>
-            <p>Presented December 2024</p>
-            <button type="button" class="collapsible" onclick="collapse()">Description</button>
-                <div class="content">
-                    <img class="right" src="TarotCards.jpg" alt="Pile of tarot cards">
-                    <p>In this presentation I attempt to find how reliable tarot readings can be.</p>
-                    <p>I do this by examing the probability behind tarot draws and the meanings</p>
-                    <p>behind the cards. After this I show how knowing the probability of card</p>
-                    <p>draws can influence the outcome of predictions in a love or career</p>
-                    <p>reading. This shows how card readers can often be mathematicians as</p>
-                    <p>well as seers or fortune tellers.</p>
-                </div>
-            <div class="subHead">Rust Crash Course</div>
-            <p>Presented March 2025</p>
-            <button type="button" class="collapsible" onclick="collapse()">Description</button>
-                <div class="content">
-                    <img class="right" src="RustLogo.png" alt="Rust Programming language logo">
-                    <p>In this presentation I give a crash course in the basics of Rust</p>
-                    <p>programming language. I cover a number of the basic concepts in Rust</p>
-                    <p>that make it unique such as shadowing and ownership. Due to the</p>
-                    <p>structure of Rust it is much more memory safe than other programming</p>
-                    <p>languages like c that allow for unsafe memory addressing. To demonstrate</p>
-                    <p>the language I also show a simple example program written in Rust.</p>
-                </div>
-        </section>
 
-        <div class="sideNav">
-            <ul>
-                <li><a href="index.html">Homepage</a></li>
-                <li><a href="academic.html">Academic Achivements</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="professionalExp.html">Professional Experience</a></li>
-                <li><a href="projects.html">Projects</a></li>
-            </ul>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="default.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="script.js"></script>
+    <title>Projects</title>
+</head>
+
+<body>
+    <header>
+        <h1>Projects</h1>
+    </header>
+    <section>
+        <h2>Professional Presentations</h2>
+        <div class="subHead">Probability & Tarot Readings</div>
+        <p>Presented December 2024</p>
+        <button type="button" class="collapsible" onclick="collapse()">Description</button>
+        <div class="content">
+            <img class="right" src="TarotCards.jpg" alt="Pile of tarot cards">
+            <p>In this presentation I attempt to find how reliable tarot readings can be.</p>
+            <p>I do this by examing the probability behind tarot draws and the meanings</p>
+            <p>behind the cards. After this I show how knowing the probability of card</p>
+            <p>draws can influence the outcome of predictions in a love or career</p>
+            <p>reading. This shows how card readers can be seen mathematicians as</p>
+            <p>opposed to seers or fortune tellers.</p>
         </div>
-        <footer>
-            <p>Last Modified: May 2025</p>
-        </footer>
-    </body>
+        <div class="subHead">Rust Crash Course</div>
+        <p>Presented March 2025</p>
+        <button type="button" class="collapsible" onclick="collapse()">Description</button>
+        <div class="content">
+            <img class="right" src="RustLogo.png" alt="Rust Programming language logo">
+            <p>In this presentation I give a crash course in the basics of Rust</p>
+            <p>programming language. I cover a number of the basic concepts in Rust</p>
+            <p>that make it unique such as shadowing and ownership. Due to the</p>
+            <p>structure of Rust it is much more memory safe than other programming</p>
+            <p>languages like c that allow for unsafe memory addressing. To demonstrate</p>
+            <p>the language I also show a simple example program written in Rust.</p>
+        </div>
+        <div class="subHead">Capstone Project</div>
+        <p>Presented April 2026</p>
+        <button type="button" , class="collapsible" onclick="collapse()">Description</button>
+        <div class="content">
+            <p>Presentation covering my capstone research performed as part of my university honors program project.
+                Here I discuss the dangers associated with memory unsafe programming languages such as C and assembly
+                and the mitigation measures commonly employed. These measures often fall short of actually preventing
+                memory vulnerabilities from being exploited, and have resulted in many large scale cyber attacks. The
+                most comprehensive course of action in preventing these memory vulnerabilities from being exploited is
+                the wide scale transition to memory safe programming languages. However, this process is slow and
+                expensive, often involving the refactoring of legacy code. The full paper can be downloaded <a
+                    href="Mitigation of Memory Vulnerabilities, Necessary Shift to Memory Safe Programming Languages.pdf"
+                    download>here</a>.
+            </p>
+        </div>
+    </section>
+    <section>
+        <h2>Programs</h2>
+        <div class="subHead">Gesture Analyzer</div>
+        <p>Python project that uses a neural network to analyze hand gestures that appear on a web cam. Images are
+            classified in real time based on gesture displayed on screen and confidence that gesture matches a list of
+            trained gestures. Full code for the project can be found <a
+                href="https://github.com/Wilesc477/Gesture-Analyzer">here</a>
+        </p>
+        <div class="subHead">Online Lab Notebooks</div>
+        <p>Full stack project created for my Computer Science capstone. Project is designed to provide chemistry
+            students at Mount St. Mary's University with a means to edit lab notebooks online. Project features a web
+            interface that allows users to log in, create, save, and edit lab notebooks. In order to save lab notebooks
+            the project uses a sqlite database scheme to save user login information and lab notebooks with metadata.
+            The repository containing the full project can be found <a
+                href="https://github.com/Wilesc477/Lab-Notes-Online">here</a>
+        </p>
+    </section>
+
+    <div class="sideNav">
+        <ul>
+            <li><a href="index.html">Homepage</a></li>
+            <li><a href="academic.html">Academic Achivements</a></li>
+            <li><a href="skills.html">Skills / Certifications</a></li>
+            <li><a href="professionalExp.html">Professional Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+        </ul>
+    </div>
+    <footer>
+        <p>Last Modified: May 2026</p>
+    </footer>
+</body>
